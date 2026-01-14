@@ -163,6 +163,11 @@ nav a:focus::after {
   width: 100%;
 }
 
+.elvalaszto{
+  border-bottom: 2px solid #ccc;
+  padding: 30px;
+}
+
 /* Tablet */
 @media (min-width: 768px) {
   .hero h1 {
